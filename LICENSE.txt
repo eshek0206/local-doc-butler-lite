@@ -1,0 +1,13 @@
+Local Doc Butler — Licence (draft, pending seller review)
+
+Lite edition: free for personal and commercial use. Redistribution of the
+unmodified Lite package is allowed with this notice included.
+
+Pro edition: one licence covers one person on their own machines.
+You may use it for your own business documents. You may not resell,
+redistribute, or publish the Pro package or its templates as your own
+product. No DRM is applied; this licence works on trust.
+
+The software is provided as-is, without warranty. Extraction results are
+flagged needs_review when code verification fails, but you remain
+responsible for checking figures before acting on them.
